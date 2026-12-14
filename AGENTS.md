@@ -40,8 +40,10 @@
 
 ## 本仓库 Git 同步
 
-- 远端 `origin`：<https://github.com/gadfly-hbo/OC-A-UserTest>，是本仓库的最新基线。Mac mini 克隆 `/Users/bendandebaba/DevWorkSpace/OC-A-UserTest`，MacBook 克隆 `/Users/huangbo/Dev/OC-A-UserTest`，三端以远端为准。
+- 远端 `origin`：<https://github.com/gadfly-hbo/OC-A-UserTest>（公开），是本仓库的最新基线。Mac mini 克隆 `/Users/bendandebaba/DevWorkSpace/OC-A-UserTest`，MacBook 克隆 `/Users/huangbo/Dev/OC-A-UserTest`，三端以远端为准。
 - 开工前先 `git pull --ff-only` 取远端最新。做完就把改动（报告、证据、本文件）提交并推送到远端，推送后用 `git ls-remote origin refs/heads/main` 回读，远端 SHA 与本地 HEAD 一致才算推完。推送被拒就先 `git pull --no-rebase` 再推；有冲突停下报告，不强推。
+- Mac mini 推送后经 `ssh macbook` 把 MacBook 克隆快进到远端，用户已长期授权，不再逐次确认。只在 MacBook 克隆无进行中操作、工作树干净、停在 `main`、仅落后远端时 `git merge --ff-only origin/main`；任一不满足就跳过，并在回报里写明卡在哪条检查。
+- 仓库公开：报告与证据入库前核一遍，凭据、个人数据和真实业务数据不入库。
 
 ## 本机环境（Mac mini）
 
